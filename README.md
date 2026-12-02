@@ -12,17 +12,17 @@ Live page: https://queenatomic.github.io/outbound-system/
 
 Email + LinkedIn, India, November 2026.
 
-## What's inside
+## What's inside (all on the live page)
 
 | Folder | What it shows |
 |---|---|
-| [01-icp-and-signals](01-icp-and-signals/) | Who we targeted, the signal, exclusions, enrichment order |
-| [02-campaign](02-campaign/) | Email and LinkedIn sequences, and how every email was personalised from product data |
-| [03-reply-routing](03-reply-routing/) | What happens after someone says yes |
-| [04-when-it-broke](04-when-it-broke/) | Duplicate leads broke attribution. How it was found and fixed |
-| [05-results-and-test](05-results-and-test/) | Numbers, and the one test that moved reply rate from 6.3% to 9.9% |
-| [06-day-one-plan](06-day-one-plan/) | How I'd start a new done-for-you client in week one |
-| [07-more-systems](07-more-systems/) | The community system behind 3.4 Cr INR influenced pipeline |
+| 01-icp-and-signals | Who we targeted, the signal, exclusions, enrichment order |
+| 02-campaign | Email and LinkedIn sequences, and how every email was personalised from product data |
+| 03-reply-routing | What happens after someone says yes |
+| 04-when-it-broke | Duplicate leads broke attribution. How it was found and fixed |
+| 05-results-and-test | Numbers, and the one test that moved reply rate from 6.3% to 9.9% |
+| 06-day-one-plan | How I'd start a new done-for-you client in week one |
+| 07-more-systems | The community system behind 3.4 Cr INR influenced pipeline |
 
 All company and people names are removed. Sample data is illustrative.
 

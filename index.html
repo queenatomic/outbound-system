@@ -23,6 +23,12 @@ img{width:100%;border:1px solid var(--line);border-radius:12px;margin:12px 0}
 ol{padding-left:20px}li{margin:6px 0}
 a{color:var(--accent)}footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
 @media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:27px}}
+details{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#fff}
+summary{cursor:pointer;padding:14px 18px;font-weight:600}
+.md{padding:0 18px 14px}.md h2{font-size:17px;margin:22px 0 6px}.md ul,.md ol{padding-left:20px}.md table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+.md th,.md td{border:1px solid var(--line);padding:6px 8px;text-align:left}.md th{background:var(--soft)}
+.md blockquote{margin:10px 0;padding:10px 14px;background:var(--soft);border-left:3px solid var(--line);border-radius:6px}
+.md pre{background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre-wrap}
 </style>
 </head>
 <body>
@@ -42,18 +48,63 @@ a{color:var(--accent)}footer{margin-top:64px;padding-top:20px;border-top:1px sol
 
 <h2>The system</h2>
 <p>Goal: book demos with brands that spent heavily on influencers from August to November.</p>
-<img src="assets/workflow.svg" alt="Workflow from signal to meeting">
+<svg style="width:100%;height:auto;border:1px solid #e5e7eb;border-radius:12px;margin:12px 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9aa3b2"/></marker></defs>
+<text x="40" y="36" font-size="18" font-weight="700" fill="#111827">Signal in to CRM updated</text>
+<rect x="40" y="56" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="93.0" r="16" fill="#111827"/><text x="78" y="98.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="110" y="88" font-size="17" font-weight="700" fill="#111827">Signal</text>
+<text x="260" y="87" font-size="15" fill="#374151">40+ mega creators, Aug to Nov</text>
+<text x="260" y="110" font-size="13" fill="#6b7280">first-party product data</text>
+<line x1="380.0" y1="132" x2="380.0" y2="152" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="156" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="193.0" r="16" fill="#111827"/><text x="78" y="198.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="110" y="188" font-size="17" font-weight="700" fill="#111827">Qualify</text>
+<text x="260" y="187" font-size="15" fill="#374151">drop customers + open pipeline</text>
+<text x="260" y="210" font-size="13" fill="#6b7280">freemium users score higher</text>
+<line x1="380.0" y1="232" x2="380.0" y2="252" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="256" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="293.0" r="16" fill="#111827"/><text x="78" y="298.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="110" y="288" font-size="17" font-weight="700" fill="#111827">Enrich</text>
+<text x="260" y="287" font-size="15" fill="#374151">Apollo → verify → fill gaps</text>
+<text x="260" y="310" font-size="13" fill="#6b7280">paid lookups only on leftovers</text>
+<line x1="380.0" y1="332" x2="380.0" y2="352" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="356" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="393.0" r="16" fill="#111827"/><text x="78" y="398.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<text x="110" y="388" font-size="17" font-weight="700" fill="#111827">Personalise</text>
+<text x="260" y="387" font-size="15" fill="#374151">brand data + rules + fallbacks</text>
+<text x="260" y="410" font-size="13" fill="#6b7280">sampled before send</text>
+<line x1="380.0" y1="432" x2="380.0" y2="452" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="456" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="493.0" r="16" fill="#111827"/><text x="78" y="498.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">5</text>
+<text x="110" y="488" font-size="17" font-weight="700" fill="#111827">Send</text>
+<text x="260" y="487" font-size="15" fill="#374151">3 emails + 2 LinkedIn touches</text>
+<text x="260" y="510" font-size="13" fill="#6b7280">day 0, 3, 7</text>
+<line x1="380.0" y1="532" x2="380.0" y2="552" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="556" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="593.0" r="16" fill="#111827"/><text x="78" y="598.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">6</text>
+<text x="110" y="588" font-size="17" font-weight="700" fill="#111827">Reply</text>
+<text x="260" y="587" font-size="15" fill="#374151">matched on email ID</text>
+<text x="260" y="610" font-size="13" fill="#6b7280">update, never duplicate</text>
+<line x1="380.0" y1="632" x2="380.0" y2="652" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="656" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="693.0" r="16" fill="#111827"/><text x="78" y="698.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">7</text>
+<text x="110" y="688" font-size="17" font-weight="700" fill="#111827">Meeting</text>
+<text x="260" y="687" font-size="15" fill="#374151">AE calendar blocked</text>
+<text x="260" y="710" font-size="13" fill="#6b7280">prep notes due 1 day before</text>
+</svg>
 
 <h2>Finding who's in market</h2>
 <div class="card"><h3>The signal</h3><p>Brands that worked with <b>40+ mega creators</b> between August and November, taken from first-party product data. That means budget, plus a reporting problem right now: nobody can easily show ROI across 40 creators.</p></div>
 <div class="card"><h3>Who to leave out</h3><p>Existing customers and open pipeline dropped. Past freemium users scored higher. Targeted D2C and legacy brands, including sub-brands, reaching Influencer Marketing Managers, Heads of Digital and Brand Managers.</p></div>
-<p><a href="01-icp-and-signals/">Full ICP and scoring</a> · <a href="assets/sample-rows.svg">Sample rows (illustrative)</a></p>
+<p><a href="#d-icp">Full ICP and scoring</a> · <a href="#d-rows">Sample rows (illustrative)</a></p>
 
 <h2>Making every message about them</h2>
 <div class="card"><h3>Personalised from product data</h3><p>For each brand: creator count, tier mix (nano to A-list), campaign theme, top 3 creators and combined engagement. Emails were written with offering docs, example emails built on these data points, writing rules and fallback rules for missing data. Sampled before every send.</p>
 <div class="tags"><span class="tag">Claude Code</span><span class="tag">first-party data</span></div></div>
 <div class="card"><h3>Two channels, two jobs</h3><p><b>Email</b> (day 0, 3, 7) shows the brand something about its own activity and ends with a free audit they can say yes to in one word. <b>LinkedIn</b> builds a personal connection and offers reporting they can take to their management.</p></div>
-<p><a href="02-campaign/">See the sequences</a></p>
+<p><a href="#d-campaign">See the sequences</a></p>
 
 <h2>What I removed</h2>
 <div class="card"><h3>Paid enrichment as the first step</h3><p>The team already owned Apollo seats, so every lookup there cost nothing extra. Verification came next, and a paid tool ran only on the leftovers. Data got cleaner and more people per brand became reachable.</p>
@@ -65,8 +116,28 @@ a{color:var(--accent)}footer{margin-top:64px;padding-top:20px;border-top:1px sol
 
 <h2>When it broke</h2>
 <div class="card"><h3>Duplicate leads broke attribution</h3><p>Past freemium users already lived in the CRM, so replies created a second record. One person looked like two leads and nobody could say which motion created the meeting. Reports showed more leads than people, and tracing them back exposed repeated email IDs.</p></div>
-<img src="assets/dedupe-rule.svg" alt="Dedupe rule: match on email ID">
-<p><a href="04-when-it-broke/">Full write-up</a></p>
+<svg style="width:100%;height:auto;border:1px solid #e5e7eb;border-radius:12px;margin:12px 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9aa3b2"/></marker></defs>
+<text x="40" y="36" font-size="18" font-weight="700" fill="#111827">CRM rule: one person, one record</text>
+<rect x="250" y="56" width="260" height="56" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<text x="380" y="90" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">New reply or new lead</text>
+<line x1="380" y1="112" x2="380" y2="146" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<polygon points="380,150 520,200 380,250 240,200" fill="#111827"/>
+<text x="380" y="196" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Email ID already</text>
+<text x="380" y="216" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">in CRM?</text>
+<line x1="240" y1="200" x2="170" y2="200" stroke="#9aa3b2" stroke-width="2"/><line x1="170" y1="200" x2="170" y2="262" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<line x1="520" y1="200" x2="590" y2="200" stroke="#9aa3b2" stroke-width="2"/><line x1="590" y1="200" x2="590" y2="262" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<text x="205" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="#15803d">Yes</text>
+<text x="555" y="190" text-anchor="middle" font-size="14" font-weight="700" fill="#6b7280">No</text>
+<rect x="40" y="268" width="260" height="70" rx="12" fill="#ecfdf3" stroke="#a7e3bd"/>
+<text x="170" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">Update existing lead</text>
+<text x="170" y="320" text-anchor="middle" font-size="13" fill="#166534">source, campaign, reply status</text>
+<rect x="460" y="268" width="260" height="70" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<text x="590" y="298" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Create new lead</text>
+<text x="590" y="320" text-anchor="middle" font-size="13" fill="#6b7280">tagged with campaign source</text>
+</svg>
+<p><a href="#d-broke">Full write-up</a></p>
 
 <h2>One test, one variable</h2>
 <p>Email 2, generic version vs a version naming the brand's competitors with real numbers. Same audience, timing and sender.</p>
@@ -84,7 +155,342 @@ a{color:var(--accent)}footer{margin-top:64px;padding-top:20px;border-top:1px sol
 
 <h2>More systems</h2>
 <div class="card"><h3>Brand community: 3.4 Cr INR influenced pipeline, 136% of target</h3><p>Named accounts, existing customers and brand managers invited to meetups. Word of mouth from customers did a lot of the selling. Every attendee enters the pipeline, then a nurture track driven by their product activity signals, with an ask to book a meeting.</p></div>
-
+<h2>The details</h2><p class="note">Click to expand.</p><details id="d-icp"><summary>ICP, signals and enrichment</summary><div class="md"><h2>Goal</h2>
+<p>Book demos with brands that spent heavily on influencer marketing between August and November 2026.</p>
+<h2>Who</h2>
+<ul>
+<li>
+<p><strong>Companies:</strong> new age D2C brands and legacy brands (including their sub-brands), India</p>
+</li>
+<li>
+<p><strong>Titles:</strong> Influencer Marketing Managers, Heads of Digital, Brand Managers</p>
+</li>
+</ul>
+<h2>The signal</h2>
+<p>A brand qualified if it <strong>worked with at least 40 mega creators between August and November</strong>.</p>
+<p>This came from our own first-party product data, not a bought list. It tells us two things at once: the brand has budget, and it has a reporting problem right now, because nobody can easily show ROI across 40+ creators.</p>
+<h2>Scoring and exclusions</h2>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Existing customer</td>
+<td>Drop</td>
+</tr>
+<tr>
+<td>Already in pipeline</td>
+<td>Drop</td>
+</tr>
+<tr>
+<td>Used the freemium version before</td>
+<td>Score higher (already knows the product)</td>
+</tr>
+<tr>
+<td>40+ mega creators in the window</td>
+<td>Qualify</td>
+</tr>
+</tbody>
+</table>
+<p>Result: <strong>1,300 brands, 5,000 leads.</strong> Legacy brands carry several sub-brands, so one company often meant several buyers.</p>
+<h2>Enrichment order</h2>
+<p><code>Apollo (seats already owned)  →  NeverBounce (verify)  →  Treg (only for what's still missing)</code></p>
+<p><strong>What I removed:</strong> paid enrichment as the default first step. The team already had Apollo seats, so every lookup there cost nothing extra. Paid lookups ran only on the leftovers. The bonus was better data quality and more reachable people per brand.</p>
+<p>See sample rows (illustrative, anonymised).</p></div></details><details id="d-campaign"><summary>Email and LinkedIn sequences</summary><div class="md"><p>Two channels, one job each.</p>
+<ul>
+<li>
+<p><strong>Email</strong> shows the brand something about its own activity.</p>
+</li>
+<li>
+<p><strong>LinkedIn</strong> builds a personal connection and helps the buyer look good in front of their management.</p>
+</li>
+</ul>
+<h2>How every email was personalised</h2>
+<p>For each brand, we pulled from our own product data:</p>
+<ul>
+<li>
+<p>Number of creators the brand worked with</p>
+</li>
+<li>
+<p>Tier mix: nano, micro, mega, A-list</p>
+</li>
+<li>
+<p>Campaign theme, if one was visible</p>
+</li>
+<li>
+<p>Top 3 creators</p>
+</li>
+<li>
+<p>Combined engagement</p>
+</li>
+</ul>
+<p>Claude Code wrote every email using:</p>
+<ul>
+<li>
+<p>Our offering docs</p>
+</li>
+<li>
+<p>A skill with example emails built on these exact data points</p>
+</li>
+<li>
+<p>Writing rules, plus <strong>fallback rules</strong> for brands where a data point was missing</p>
+</li>
+<li>
+<p><strong>Quality check:</strong> sampled emails reviewed before each send</p>
+</li>
+</ul>
+<p>(The prompt and skill files are not shared here.)</p>
+<h2>Email sequence</h2>
+<p><strong>Email 1 (day 0): their own news, our reporting angle</strong></p>
+<blockquote>
+<p>Hi {first_name},</p>
+<p>{Brand} unveiling a new TV commercial on {date}, with community voices, music and storytelling, is a warm way to build on its {product} legacy.</p>
+<p>With a TV film feeding social, the useful view is how each creator performed, side by side. Our consolidated reports show that in one live view, ranked by performance and split by campaign, city and creator.</p>
+<p>Can I show it to you on a 20 minute call next week?</p>
+</blockquote>
+<p><strong>Email 2 (day 3): brand fit, or competitor numbers (the tested step)</strong></p>
+<blockquote>
+<p>Hi {first_name},</p>
+<p>{Brand A}, {Brand B} and {Brand C} each speak to a different crowd, so the right creator differs by brand.
+Our brand fit index scores every creator's fit with each brand's identity and audience, so each gets the right voices.</p>
+<p>Want to see it run on a brief of your own? 15 minutes is enough.</p>
+</blockquote>
+<p>The variant that won named the brand's competitors with real numbers from their activity. See the test.</p>
+<p><strong>Email 3 (day 7): the free audit</strong></p>
+<blockquote>
+<p>Hi {first_name},</p>
+<p>After {event} and a festive season just closed, creator numbers around {Group}'s events deserve a second look.</p>
+<p>Share your festive creator handles and we'll audit them for free: real reach, engagement, audience quality and brand fit. Then compare it with the numbers you already have.</p>
+<p>Just reply "Yes" and I'll take it from there.</p>
+</blockquote>
+<p>Why it works: the ask is one word, and the value is something they can take to their boss.</p>
+<h2>LinkedIn sequence</h2>
+<ol>
+<li>
+<p><strong>Connect</strong> with the buyer</p>
+</li>
+<li>
+<p><strong>Like</strong> a recent post</p>
+</li>
+<li>
+<p><strong>Message:</strong> free reporting they can show to their management, because influencer ROI is hard to show</p>
+</li>
+<li>
+<p><strong>Follow up:</strong> a teaser of one big number from their own activity, and a question: is someone else the right person for this?</p>
+</li>
+</ol></div></details><details id="d-routing"><summary>Reply routing</summary><div class="md"><p>Everything runs through the CRM. No reply lives only in an inbox.</p>
+<h2>After a positive reply</h2>
+<ol>
+<li>
+<p>Reply logged against the existing lead (see dedupe rule)</p>
+</li>
+<li>
+<p>Meeting booked → the <strong>AE's calendar is blocked</strong> automatically</p>
+</li>
+<li>
+<p>The AE must add <strong>prep notes in the CRM one day before</strong> the meeting</p>
+</li>
+</ol>
+<p>The prep note does two jobs: it proves the AE did their research, and it confirms they accepted the meeting. No note, no surprise no-shows on our side.</p></div></details><details id="d-broke"><summary>When it broke: full write-up</summary><div class="md"><h2>What broke</h2>
+<p>Many people we reached had used the freemium version before, so they already existed in the CRM. Replies created <strong>new lead records</strong> instead of updating the old ones.</p>
+<h2>Why it mattered</h2>
+<p>Attribution broke. The same person showed up as two leads, one from freemium and one from outbound, and we couldn't say which motion actually created the meeting.</p>
+<h2>How it was found</h2>
+<p>Reporting showed more leads than people. Tracing those back led to the same email IDs appearing twice, mostly freemium users.</p>
+<h2>The fix</h2>
+<p>Email ID became the match key.</p>
+<ul>
+<li>
+<p><strong>Email already exists</strong> → update that lead's properties (source, campaign, reply status). No new record.</p>
+</li>
+<li>
+<p><strong>Email is new</strong> → create the lead.</p>
+</li>
+</ul>
+<h2>What changed after</h2>
+<p>One person, one record, full history. Freemium-to-outbound journeys became visible instead of split.</p></div></details><details id="d-results"><summary>Results and the test</summary><div class="md"><h2>Results (email + LinkedIn, November 2026)</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brands targeted</td>
+<td>1,300</td>
+</tr>
+<tr>
+<td>Leads targeted</td>
+<td>5,000</td>
+</tr>
+<tr>
+<td>Replies</td>
+<td>463 (9.3%)</td>
+</tr>
+<tr>
+<td>Positive replies</td>
+<td>338</td>
+</tr>
+<tr>
+<td>Meetings booked</td>
+<td>203</td>
+</tr>
+</tbody>
+</table>
+<h2>The test: one variable</h2>
+<p><strong>Step tested:</strong> email 2
+<strong>What changed:</strong> generic version vs a version naming the brand's competitors with real numbers from their activity
+<strong>Everything else:</strong> same audience, same timing, same sender</p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Reply rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generic</td>
+<td>6.3%</td>
+</tr>
+<tr>
+<td>Competitor numbers</td>
+<td><strong>9.9%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>What I took from it:</strong> buyers reply when they see where they stand against brands they watch. Context beats claims.</p></div></details><details id="d-rows"><summary>Sample lead rows (illustrative, anonymised)</summary><div class="md" style="overflow-x:auto"><svg style="min-width:700px;width:100%;height:auto;border:1px solid #e5e7eb;border-radius:12px;margin:12px 0" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#111827">Sample lead rows</text>
+<text x="20" y="54" font-size="12" fill="#b45309">Illustrative, anonymised data. Not real companies or people.</text>
+<rect x="10" y="70" width="980" height="30" fill="#111827" rx="6"/>
+<text x="20" y="90" fill="#fff" font-weight="600">Company</text>
+<text x="215" y="90" fill="#fff" font-weight="600">Type</text>
+<text x="290" y="90" fill="#fff" font-weight="600">Title</text>
+<text x="500" y="90" fill="#fff" font-weight="600">Mega creators</text>
+<text x="610" y="90" fill="#fff" font-weight="600">Freemium</text>
+<text x="690" y="90" fill="#fff" font-weight="600">Email source</text>
+<text x="790" y="90" fill="#fff" font-weight="600">LinkedIn URL</text>
+<rect x="10" y="100" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="120" fill="#374151">Brand 01</text>
+<text x="215" y="120" fill="#374151">D2C</text>
+<text x="290" y="120" fill="#374151">Head of Digital</text>
+<text x="500" y="120" fill="#374151">81</text>
+<text x="610" y="120" fill="#374151">No</text>
+<text x="690" y="120" fill="#374151">Apollo</text>
+<text x="790" y="120" fill="#374151">linkedin.com/in/sample-01</text>
+<text x="20" y="150" fill="#374151">Brand 02</text>
+<text x="215" y="150" fill="#374151">D2C</text>
+<text x="290" y="150" fill="#374151">Brand Manager</text>
+<text x="500" y="150" fill="#374151">59</text>
+<text x="610" y="150" fill="#374151">No</text>
+<text x="690" y="150" fill="#374151">Apollo</text>
+<text x="790" y="150" fill="#374151">linkedin.com/in/sample-02</text>
+<rect x="10" y="160" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="180" fill="#374151">Brand 03 / Sub-brand D</text>
+<text x="215" y="180" fill="#374151">Legacy</text>
+<text x="290" y="180" fill="#374151">Senior Brand Manager</text>
+<text x="500" y="180" fill="#374151">90</text>
+<text x="610" y="180" fill="#374151">No</text>
+<text x="690" y="180" fill="#374151">Treg</text>
+<text x="790" y="180" fill="#374151">linkedin.com/in/sample-03</text>
+<text x="20" y="210" fill="#374151">Brand 04</text>
+<text x="215" y="210" fill="#374151">D2C</text>
+<text x="290" y="210" fill="#374151">Influencer Marketing Lead</text>
+<text x="500" y="210" fill="#374151">123</text>
+<text x="610" y="210" fill="#374151">Yes</text>
+<text x="690" y="210" fill="#374151">Apollo</text>
+<text x="790" y="210" fill="#374151">linkedin.com/in/sample-04</text>
+<rect x="10" y="220" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="240" fill="#374151">Brand 05</text>
+<text x="215" y="240" fill="#374151">D2C</text>
+<text x="290" y="240" fill="#374151">Influencer Marketing Manager</text>
+<text x="500" y="240" fill="#374151">46</text>
+<text x="610" y="240" fill="#374151">No</text>
+<text x="690" y="240" fill="#374151">Apollo</text>
+<text x="790" y="240" fill="#374151">linkedin.com/in/sample-05</text>
+<text x="20" y="270" fill="#374151">Brand 06 / Sub-brand C</text>
+<text x="215" y="270" fill="#374151">Legacy</text>
+<text x="290" y="270" fill="#374151">Head of Digital</text>
+<text x="500" y="270" fill="#374151">49</text>
+<text x="610" y="270" fill="#374151">No</text>
+<text x="690" y="270" fill="#374151">Apollo</text>
+<text x="790" y="270" fill="#374151">linkedin.com/in/sample-06</text>
+<rect x="10" y="280" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="300" fill="#374151">Brand 07</text>
+<text x="215" y="300" fill="#374151">D2C</text>
+<text x="290" y="300" fill="#374151">Brand Manager</text>
+<text x="500" y="300" fill="#374151">108</text>
+<text x="610" y="300" fill="#374151">No</text>
+<text x="690" y="300" fill="#374151">Treg</text>
+<text x="790" y="300" fill="#374151">linkedin.com/in/sample-07</text>
+<text x="20" y="330" fill="#374151">Brand 08</text>
+<text x="215" y="330" fill="#374151">D2C</text>
+<text x="290" y="330" fill="#374151">Senior Brand Manager</text>
+<text x="500" y="330" fill="#374151">52</text>
+<text x="610" y="330" fill="#374151">Yes</text>
+<text x="690" y="330" fill="#374151">Apollo</text>
+<text x="790" y="330" fill="#374151">linkedin.com/in/sample-08</text>
+<rect x="10" y="340" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="360" fill="#374151">Brand 09 / Sub-brand B</text>
+<text x="215" y="360" fill="#374151">Legacy</text>
+<text x="290" y="360" fill="#374151">Influencer Marketing Lead</text>
+<text x="500" y="360" fill="#374151">86</text>
+<text x="610" y="360" fill="#374151">No</text>
+<text x="690" y="360" fill="#374151">Apollo</text>
+<text x="790" y="360" fill="#374151">linkedin.com/in/sample-09</text>
+<text x="20" y="390" fill="#374151">Brand 10</text>
+<text x="215" y="390" fill="#374151">D2C</text>
+<text x="290" y="390" fill="#374151">Influencer Marketing Manager</text>
+<text x="500" y="390" fill="#374151">114</text>
+<text x="610" y="390" fill="#374151">No</text>
+<text x="690" y="390" fill="#374151">Apollo</text>
+<text x="790" y="390" fill="#374151">linkedin.com/in/sample-10</text>
+<rect x="10" y="400" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="420" fill="#374151">Brand 11</text>
+<text x="215" y="420" fill="#374151">D2C</text>
+<text x="290" y="420" fill="#374151">Head of Digital</text>
+<text x="500" y="420" fill="#374151">47</text>
+<text x="610" y="420" fill="#374151">No</text>
+<text x="690" y="420" fill="#374151">Treg</text>
+<text x="790" y="420" fill="#374151">linkedin.com/in/sample-11</text>
+<text x="20" y="450" fill="#374151">Brand 12 / Sub-brand A</text>
+<text x="215" y="450" fill="#374151">Legacy</text>
+<text x="290" y="450" fill="#374151">Brand Manager</text>
+<text x="500" y="450" fill="#374151">104</text>
+<text x="610" y="450" fill="#374151">Yes</text>
+<text x="690" y="450" fill="#374151">Apollo</text>
+<text x="790" y="450" fill="#374151">linkedin.com/in/sample-12</text>
+<rect x="10" y="460" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="480" fill="#374151">Brand 13</text>
+<text x="215" y="480" fill="#374151">D2C</text>
+<text x="290" y="480" fill="#374151">Senior Brand Manager</text>
+<text x="500" y="480" fill="#374151">67</text>
+<text x="610" y="480" fill="#374151">No</text>
+<text x="690" y="480" fill="#374151">Apollo</text>
+<text x="790" y="480" fill="#374151">linkedin.com/in/sample-13</text>
+<text x="20" y="510" fill="#374151">Brand 14</text>
+<text x="215" y="510" fill="#374151">D2C</text>
+<text x="290" y="510" fill="#374151">Influencer Marketing Lead</text>
+<text x="500" y="510" fill="#374151">44</text>
+<text x="610" y="510" fill="#374151">No</text>
+<text x="690" y="510" fill="#374151">Apollo</text>
+<text x="790" y="510" fill="#374151">linkedin.com/in/sample-14</text>
+<rect x="10" y="520" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="540" fill="#374151">Brand 15 / Sub-brand D</text>
+<text x="215" y="540" fill="#374151">Legacy</text>
+<text x="290" y="540" fill="#374151">Influencer Marketing Manager</text>
+<text x="500" y="540" fill="#374151">51</text>
+<text x="610" y="540" fill="#374151">No</text>
+<text x="690" y="540" fill="#374151">Treg</text>
+<text x="790" y="540" fill="#374151">linkedin.com/in/sample-15</text>
+</svg></div></details>
 <footer>
 <b>Mahima Gupta</b><br>
 <a href="mailto:gmahima955@gmail.com">gmahima955@gmail.com</a> · <a href="https://www.linkedin.com/in/mahimaguptaa">LinkedIn</a> · <a href="https://github.com/queenatomic/outbound-system">Repo</a>
