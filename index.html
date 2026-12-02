@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One outbound system, end to end | Mahima Gupta</title>
+<style>
+:root{--ink:#111827;--mute:#6b7280;--line:#e5e7eb;--soft:#f5f7fb;--accent:#2563eb}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+main{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:34px;line-height:1.2;margin:0 0 10px}h2{font-size:22px;margin:56px 0 12px}
+.sub{color:var(--mute);font-size:17px;margin:0}.who{font-size:15px;color:var(--mute);margin-top:18px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:32px 0 8px}
+.stat{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center}
+.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+img{width:100%;border:1px solid var(--line);border-radius:12px;margin:12px 0}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:12px 0}
+.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0}
+.tags{margin-top:8px}.tag{display:inline-block;font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;background:#fff}
+.test{display:flex;gap:12px;align-items:center;margin:14px 0}.test div{flex:1;text-align:center;border-radius:12px;padding:16px;border:1px solid var(--line)}
+.test b{font-size:28px;display:block}.win{background:#ecfdf3;border-color:#a7e3bd!important}
+ol{padding-left:20px}li{margin:6px 0}
+a{color:var(--accent)}footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
+@media(max-width:620px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:27px}}
+</style>
+</head>
+<body>
+<main>
+<h1>One outbound system, end to end</h1>
+<p class="sub">I build outbound that starts with a signal and ends with a prepared AE walking into a booked meeting.</p>
+<p class="who">Mahima Gupta · Growth lead at a B2B influencer marketing SaaS, India</p>
+
+<div class="stats">
+<div class="stat"><b>1,300</b><span>brands</span></div>
+<div class="stat"><b>5,000</b><span>leads</span></div>
+<div class="stat"><b>9.3%</b><span>reply rate</span></div>
+<div class="stat"><b>338</b><span>positive replies</span></div>
+<div class="stat"><b>203</b><span>meetings booked</span></div>
+</div>
+<p class="note">Email + LinkedIn, India, November 2026. Names of companies and people removed.</p>
+
+<h2>The system</h2>
+<p>Goal: book demos with brands that spent heavily on influencers from August to November.</p>
+<img src="assets/workflow.svg" alt="Workflow from signal to meeting">
+
+<h2>Finding who's in market</h2>
+<div class="card"><h3>The signal</h3><p>Brands that worked with <b>40+ mega creators</b> between August and November, taken from first-party product data. That means budget, plus a reporting problem right now: nobody can easily show ROI across 40 creators.</p></div>
+<div class="card"><h3>Who to leave out</h3><p>Existing customers and open pipeline dropped. Past freemium users scored higher. Targeted D2C and legacy brands, including sub-brands, reaching Influencer Marketing Managers, Heads of Digital and Brand Managers.</p></div>
+<p><a href="01-icp-and-signals/">Full ICP and scoring</a> · <a href="assets/sample-rows.svg">Sample rows (illustrative)</a></p>
+
+<h2>Making every message about them</h2>
+<div class="card"><h3>Personalised from product data</h3><p>For each brand: creator count, tier mix (nano to A-list), campaign theme, top 3 creators and combined engagement. Emails were written with offering docs, example emails built on these data points, writing rules and fallback rules for missing data. Sampled before every send.</p>
+<div class="tags"><span class="tag">Claude Code</span><span class="tag">first-party data</span></div></div>
+<div class="card"><h3>Two channels, two jobs</h3><p><b>Email</b> (day 0, 3, 7) shows the brand something about its own activity and ends with a free audit they can say yes to in one word. <b>LinkedIn</b> builds a personal connection and offers reporting they can take to their management.</p></div>
+<p><a href="02-campaign/">See the sequences</a></p>
+
+<h2>What I removed</h2>
+<div class="card"><h3>Paid enrichment as the first step</h3><p>The team already owned Apollo seats, so every lookup there cost nothing extra. Verification came next, and a paid tool ran only on the leftovers. Data got cleaner and more people per brand became reachable.</p>
+<div class="tags"><span class="tag">Apollo</span><span class="tag">NeverBounce</span><span class="tag">Treg</span></div></div>
+
+<h2>Making sure no reply dies in an inbox</h2>
+<div class="card"><h3>Everything lands in the CRM</h3><p>Positive reply and meeting booked: the AE's calendar is blocked, and the AE must add prep notes in the CRM one day before. That proves the research is done and the meeting is accepted.</p>
+<div class="tags"><span class="tag">Zoho CRM</span></div></div>
+
+<h2>When it broke</h2>
+<div class="card"><h3>Duplicate leads broke attribution</h3><p>Past freemium users already lived in the CRM, so replies created a second record. One person looked like two leads and nobody could say which motion created the meeting. Reports showed more leads than people, and tracing them back exposed repeated email IDs.</p></div>
+<img src="assets/dedupe-rule.svg" alt="Dedupe rule: match on email ID">
+<p><a href="04-when-it-broke/">Full write-up</a></p>
+
+<h2>One test, one variable</h2>
+<p>Email 2, generic version vs a version naming the brand's competitors with real numbers. Same audience, timing and sender.</p>
+<div class="test"><div><b>6.3%</b>generic</div><div class="win"><b>9.9%</b>competitor numbers</div></div>
+<p>Buyers reply when they see where they stand against brands they watch.</p>
+
+<h2>How I'd start a new done-for-you client</h2>
+<ol>
+<li>Find the signal before building the list.</li>
+<li>Agree exclusions on day one: customers, open pipeline, past conversations.</li>
+<li>Draw the whole workflow on one page with the client before building.</li>
+<li>Launch one segment with one variable to test and reply routing live from day one.</li>
+<li>First weekly report: sent, accepted, replied, meetings, what changes next week.</li>
+</ol>
+
+<h2>More systems</h2>
+<div class="card"><h3>Brand community: 3.4 Cr INR influenced pipeline, 136% of target</h3><p>Named accounts, existing customers and brand managers invited to meetups. Word of mouth from customers did a lot of the selling. Every attendee enters the pipeline, then a nurture track driven by their product activity signals, with an ask to book a meeting.</p></div>
+
+<footer>
+<b>Mahima Gupta</b><br>
+<a href="mailto:gmahima955@gmail.com">gmahima955@gmail.com</a> · <a href="https://www.linkedin.com/in/mahimaguptaa">LinkedIn</a> · <a href="https://github.com/queenatomic/outbound-system">Repo</a>
+</footer>
+</main>
+</body>
+</html>

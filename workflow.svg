@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9aa3b2"/></marker></defs>
+<text x="40" y="36" font-size="18" font-weight="700" fill="#111827">Signal in to CRM updated</text>
+<rect x="40" y="56" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="93.0" r="16" fill="#111827"/><text x="78" y="98.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="110" y="88" font-size="17" font-weight="700" fill="#111827">Signal</text>
+<text x="260" y="87" font-size="15" fill="#374151">40+ mega creators, Aug to Nov</text>
+<text x="260" y="110" font-size="13" fill="#6b7280">first-party product data</text>
+<line x1="380.0" y1="132" x2="380.0" y2="152" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="156" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="193.0" r="16" fill="#111827"/><text x="78" y="198.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="110" y="188" font-size="17" font-weight="700" fill="#111827">Qualify</text>
+<text x="260" y="187" font-size="15" fill="#374151">drop customers + open pipeline</text>
+<text x="260" y="210" font-size="13" fill="#6b7280">freemium users score higher</text>
+<line x1="380.0" y1="232" x2="380.0" y2="252" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="256" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="293.0" r="16" fill="#111827"/><text x="78" y="298.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="110" y="288" font-size="17" font-weight="700" fill="#111827">Enrich</text>
+<text x="260" y="287" font-size="15" fill="#374151">Apollo → verify → fill gaps</text>
+<text x="260" y="310" font-size="13" fill="#6b7280">paid lookups only on leftovers</text>
+<line x1="380.0" y1="332" x2="380.0" y2="352" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="356" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="393.0" r="16" fill="#111827"/><text x="78" y="398.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<text x="110" y="388" font-size="17" font-weight="700" fill="#111827">Personalise</text>
+<text x="260" y="387" font-size="15" fill="#374151">brand data + rules + fallbacks</text>
+<text x="260" y="410" font-size="13" fill="#6b7280">sampled before send</text>
+<line x1="380.0" y1="432" x2="380.0" y2="452" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="456" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="493.0" r="16" fill="#111827"/><text x="78" y="498.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">5</text>
+<text x="110" y="488" font-size="17" font-weight="700" fill="#111827">Send</text>
+<text x="260" y="487" font-size="15" fill="#374151">3 emails + 2 LinkedIn touches</text>
+<text x="260" y="510" font-size="13" fill="#6b7280">day 0, 3, 7</text>
+<line x1="380.0" y1="532" x2="380.0" y2="552" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="556" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="593.0" r="16" fill="#111827"/><text x="78" y="598.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">6</text>
+<text x="110" y="588" font-size="17" font-weight="700" fill="#111827">Reply</text>
+<text x="260" y="587" font-size="15" fill="#374151">matched on email ID</text>
+<text x="260" y="610" font-size="13" fill="#6b7280">update, never duplicate</text>
+<line x1="380.0" y1="632" x2="380.0" y2="652" stroke="#9aa3b2" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="656" width="680" height="74" rx="12" fill="#f5f7fb" stroke="#d7dce5"/>
+<circle cx="78" cy="693.0" r="16" fill="#111827"/><text x="78" y="698.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">7</text>
+<text x="110" y="688" font-size="17" font-weight="700" fill="#111827">Meeting</text>
+<text x="260" y="687" font-size="15" fill="#374151">AE calendar blocked</text>
+<text x="260" y="710" font-size="13" fill="#6b7280">prep notes due 1 day before</text>
+</svg>

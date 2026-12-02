@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20" y="32" font-size="17" font-weight="700" fill="#111827">Sample lead rows</text>
+<text x="20" y="54" font-size="12" fill="#b45309">Illustrative, anonymised data. Not real companies or people.</text>
+<rect x="10" y="70" width="980" height="30" fill="#111827" rx="6"/>
+<text x="20" y="90" fill="#fff" font-weight="600">Company</text>
+<text x="215" y="90" fill="#fff" font-weight="600">Type</text>
+<text x="290" y="90" fill="#fff" font-weight="600">Title</text>
+<text x="500" y="90" fill="#fff" font-weight="600">Mega creators</text>
+<text x="610" y="90" fill="#fff" font-weight="600">Freemium</text>
+<text x="690" y="90" fill="#fff" font-weight="600">Email source</text>
+<text x="790" y="90" fill="#fff" font-weight="600">LinkedIn URL</text>
+<rect x="10" y="100" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="120" fill="#374151">Brand 01</text>
+<text x="215" y="120" fill="#374151">D2C</text>
+<text x="290" y="120" fill="#374151">Head of Digital</text>
+<text x="500" y="120" fill="#374151">81</text>
+<text x="610" y="120" fill="#374151">No</text>
+<text x="690" y="120" fill="#374151">Apollo</text>
+<text x="790" y="120" fill="#374151">linkedin.com/in/sample-01</text>
+<text x="20" y="150" fill="#374151">Brand 02</text>
+<text x="215" y="150" fill="#374151">D2C</text>
+<text x="290" y="150" fill="#374151">Brand Manager</text>
+<text x="500" y="150" fill="#374151">59</text>
+<text x="610" y="150" fill="#374151">No</text>
+<text x="690" y="150" fill="#374151">Apollo</text>
+<text x="790" y="150" fill="#374151">linkedin.com/in/sample-02</text>
+<rect x="10" y="160" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="180" fill="#374151">Brand 03 / Sub-brand D</text>
+<text x="215" y="180" fill="#374151">Legacy</text>
+<text x="290" y="180" fill="#374151">Senior Brand Manager</text>
+<text x="500" y="180" fill="#374151">90</text>
+<text x="610" y="180" fill="#374151">No</text>
+<text x="690" y="180" fill="#374151">Treg</text>
+<text x="790" y="180" fill="#374151">linkedin.com/in/sample-03</text>
+<text x="20" y="210" fill="#374151">Brand 04</text>
+<text x="215" y="210" fill="#374151">D2C</text>
+<text x="290" y="210" fill="#374151">Influencer Marketing Lead</text>
+<text x="500" y="210" fill="#374151">123</text>
+<text x="610" y="210" fill="#374151">Yes</text>
+<text x="690" y="210" fill="#374151">Apollo</text>
+<text x="790" y="210" fill="#374151">linkedin.com/in/sample-04</text>
+<rect x="10" y="220" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="240" fill="#374151">Brand 05</text>
+<text x="215" y="240" fill="#374151">D2C</text>
+<text x="290" y="240" fill="#374151">Influencer Marketing Manager</text>
+<text x="500" y="240" fill="#374151">46</text>
+<text x="610" y="240" fill="#374151">No</text>
+<text x="690" y="240" fill="#374151">Apollo</text>
+<text x="790" y="240" fill="#374151">linkedin.com/in/sample-05</text>
+<text x="20" y="270" fill="#374151">Brand 06 / Sub-brand C</text>
+<text x="215" y="270" fill="#374151">Legacy</text>
+<text x="290" y="270" fill="#374151">Head of Digital</text>
+<text x="500" y="270" fill="#374151">49</text>
+<text x="610" y="270" fill="#374151">No</text>
+<text x="690" y="270" fill="#374151">Apollo</text>
+<text x="790" y="270" fill="#374151">linkedin.com/in/sample-06</text>
+<rect x="10" y="280" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="300" fill="#374151">Brand 07</text>
+<text x="215" y="300" fill="#374151">D2C</text>
+<text x="290" y="300" fill="#374151">Brand Manager</text>
+<text x="500" y="300" fill="#374151">108</text>
+<text x="610" y="300" fill="#374151">No</text>
+<text x="690" y="300" fill="#374151">Treg</text>
+<text x="790" y="300" fill="#374151">linkedin.com/in/sample-07</text>
+<text x="20" y="330" fill="#374151">Brand 08</text>
+<text x="215" y="330" fill="#374151">D2C</text>
+<text x="290" y="330" fill="#374151">Senior Brand Manager</text>
+<text x="500" y="330" fill="#374151">52</text>
+<text x="610" y="330" fill="#374151">Yes</text>
+<text x="690" y="330" fill="#374151">Apollo</text>
+<text x="790" y="330" fill="#374151">linkedin.com/in/sample-08</text>
+<rect x="10" y="340" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="360" fill="#374151">Brand 09 / Sub-brand B</text>
+<text x="215" y="360" fill="#374151">Legacy</text>
+<text x="290" y="360" fill="#374151">Influencer Marketing Lead</text>
+<text x="500" y="360" fill="#374151">86</text>
+<text x="610" y="360" fill="#374151">No</text>
+<text x="690" y="360" fill="#374151">Apollo</text>
+<text x="790" y="360" fill="#374151">linkedin.com/in/sample-09</text>
+<text x="20" y="390" fill="#374151">Brand 10</text>
+<text x="215" y="390" fill="#374151">D2C</text>
+<text x="290" y="390" fill="#374151">Influencer Marketing Manager</text>
+<text x="500" y="390" fill="#374151">114</text>
+<text x="610" y="390" fill="#374151">No</text>
+<text x="690" y="390" fill="#374151">Apollo</text>
+<text x="790" y="390" fill="#374151">linkedin.com/in/sample-10</text>
+<rect x="10" y="400" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="420" fill="#374151">Brand 11</text>
+<text x="215" y="420" fill="#374151">D2C</text>
+<text x="290" y="420" fill="#374151">Head of Digital</text>
+<text x="500" y="420" fill="#374151">47</text>
+<text x="610" y="420" fill="#374151">No</text>
+<text x="690" y="420" fill="#374151">Treg</text>
+<text x="790" y="420" fill="#374151">linkedin.com/in/sample-11</text>
+<text x="20" y="450" fill="#374151">Brand 12 / Sub-brand A</text>
+<text x="215" y="450" fill="#374151">Legacy</text>
+<text x="290" y="450" fill="#374151">Brand Manager</text>
+<text x="500" y="450" fill="#374151">104</text>
+<text x="610" y="450" fill="#374151">Yes</text>
+<text x="690" y="450" fill="#374151">Apollo</text>
+<text x="790" y="450" fill="#374151">linkedin.com/in/sample-12</text>
+<rect x="10" y="460" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="480" fill="#374151">Brand 13</text>
+<text x="215" y="480" fill="#374151">D2C</text>
+<text x="290" y="480" fill="#374151">Senior Brand Manager</text>
+<text x="500" y="480" fill="#374151">67</text>
+<text x="610" y="480" fill="#374151">No</text>
+<text x="690" y="480" fill="#374151">Apollo</text>
+<text x="790" y="480" fill="#374151">linkedin.com/in/sample-13</text>
+<text x="20" y="510" fill="#374151">Brand 14</text>
+<text x="215" y="510" fill="#374151">D2C</text>
+<text x="290" y="510" fill="#374151">Influencer Marketing Lead</text>
+<text x="500" y="510" fill="#374151">44</text>
+<text x="610" y="510" fill="#374151">No</text>
+<text x="690" y="510" fill="#374151">Apollo</text>
+<text x="790" y="510" fill="#374151">linkedin.com/in/sample-14</text>
+<rect x="10" y="520" width="980" height="30" fill="#f5f7fb"/>
+<text x="20" y="540" fill="#374151">Brand 15 / Sub-brand D</text>
+<text x="215" y="540" fill="#374151">Legacy</text>
+<text x="290" y="540" fill="#374151">Influencer Marketing Manager</text>
+<text x="500" y="540" fill="#374151">51</text>
+<text x="610" y="540" fill="#374151">No</text>
+<text x="690" y="540" fill="#374151">Treg</text>
+<text x="790" y="540" fill="#374151">linkedin.com/in/sample-15</text>
+</svg>
